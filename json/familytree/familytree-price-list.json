@@ -64,7 +64,7 @@
     "catalog_bin_loc": "",
     "catalog_description_1": "Print Family Tree",
     "catalog_description_2": "(Card)",
-    "catalog_specs": "Card (Inside Right)",
+    "catalog_specs": "Family Tree Card (Inside Right)",
     "catalog_price": "<ul><li><span class='money-color'>$45.00</span> Per (<strong>Family Tree Card</strong>)</li></ul><br><ul><li>A Family Tree Card is:<br><ol><br><li>Printed directly from the root's Family Tree</li><li>Displays the roots narrative</li><li>Displays as many of the the root's descendant branches as will fit on card</li><li>An optional background image can be displayed to the right of descendant branches</li></ol></ul>",
     "catalog_price_frequency": "<ul><li>Per (<strong>Family Tree Card</strong>)</li><br><li>Family Tree Card is a <strong><i>four-sided</i></strong> printed card:<br><br><ol><li>Cover (with photo)</li><li>Inside left (root's narrative)</li><li>Inside right (root's descendant branches)</li><li>Inside right (optional background image to right of descendant branches)</li><li>Back (narrative author's photo with closing statement)</li></ol></li></ul><ul><li>Combined wording (inside left and inside right) limited to <strong><i>150</i></strong> &nbsp;words.</li><br><li>Up to 3 Family Tree Card revisions allowed before additional <span class='money-color'>$10.00</span> charge due.</li></ul>",
     "catalog_item_available": "y"
@@ -78,7 +78,7 @@
     "catalog_bin_loc": "",
     "catalog_description_1": "Design, Print, Tribute",
     "catalog_description_2": "(Card)",
-    "catalog_specs": "Card",
+    "catalog_specs": "Tribute Card (Beautifully Designed!)",
     "catalog_price": "<ul><li><span class='money-color'>$45.00</span> Per (<strong>Tribute Card</strong>)</li></ul><br><ul><li>A Tribute Card can be used to:<br><ol><br><li>Pay a Special Tribute</li><li>Recognize an Event or Accomplishment</li><li>Wish Happy Birthday<li>Eulogize a Dearly Departed Loved One</li></ol></ul>",
     "catalog_price_frequency": "<ul><li>Per (<strong>Tribute Card</strong>)</li><br><li>Tribute Card is a <strong><i>four-sided</i></strong> printed card:<br><br><ol><li>Cover (with photo)</li><li>Inside left (wording)</li><li>Inside right (wording)</li><li>Back (author photo with closing statement)</li></ol></li></ul><ul><li>Combined wording (inside left and inside right) limited to <strong><i>150</i></strong> &nbsp;words.</li><br><li>Up to 3 tribute revisions allowed before additional <span class='money-color'>$10.00</span> charge due.</li></ul>",
     "catalog_item_available": "y"
